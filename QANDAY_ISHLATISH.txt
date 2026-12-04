@@ -1,0 +1,7 @@
+# Sardorbek Usmonaliyev - Portfolio
+
+## O'z rasmingizni qo'yish bo'yicha yo'riqnoma:
+1. O'zingizning rasmingizni oling va nomini `sardorbek1.jpg` deb o'zgartiring.
+2. Uni ushbu papkaning ichiga (`index.html` bilan bir joyga) tashlang.
+3. Agar rasmingiz `.png` formatida bo'lsa, `index.html` faylidagi `./sardorbek1.jpg` yozuvini `./sardorbek1.png` ga o'zgartirib qo'ying.
+4. `assets/` papkasi ichidagi `gallery-1.svg`, `project-1.svg` kabi rasmlarni ham o'zingizning loyihalaringiz skrinshotlariga almashtirishingiz mumkin.
